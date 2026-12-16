@@ -1,0 +1,5 @@
+C:\Users\ZezoH\Projects\Graduation Project\personalized-course-recommender
+.\.venv\Scripts\Activate.ps1
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+python -m pip install -r requirements.txt
+streamlit run app.py

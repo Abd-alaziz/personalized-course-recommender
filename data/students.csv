@@ -1,0 +1,401 @@
+student_id,name,major,academic_level,interests
+S001,Omar Aziz,Cyber Security,Year 3,Software Engineering;Artificial Intelligence;Data Science
+S002,Ethan Amin,Information Systems,Year 1,Web Development;Data Science
+S003,Amira Hassan,Software Engineering,Year 2,Software Engineering;Cyber Security
+S004,Yara Rahman,Computer Science,Year 1,Mathematics;Cyber Security
+S005,Ziad Sabry,Software Engineering,Year 2,Software Engineering;Cyber Security;Web Development
+S006,Sara Darwish,Computer Science,Year 4,Mathematics;Business Analytics;Artificial Intelligence
+S007,Amira Bennett,Computer Science,Year 3,Artificial Intelligence;Data Science
+S008,Yara Farouk,Information Systems,Year 2,Business Analytics;Databases
+S009,Hassan Nguyen,Data Science,Year 1,Data Science;Cyber Security
+S010,Sami Almeida,Information Systems,Year 2,Business Analytics;Mathematics;Cyber Security
+S011,Omar Rossi,Data Science,Year 1,Artificial Intelligence;Databases
+S012,Aisha Hassan,Cyber Security,Year 1,Software Engineering;Cyber Security;Business Analytics
+S013,Layla Khalil,Computer Science,Year 4,Software Engineering;Cyber Security;Web Development
+S014,Chloe Hassan,Data Science,Year 2,Artificial Intelligence;Data Science
+S015,Tariq Haddad,Data Science,Year 3,Data Science;Business Analytics
+S016,Leila Keller,Data Science,Year 1,Artificial Intelligence;Databases;Business Analytics
+S017,Hugo Fouad,Computer Science,Year 2,Artificial Intelligence;Databases
+S018,Ziad Moreau,Computer Science,Year 3,Databases;Mathematics
+S019,Mina Amin,Data Science,Year 2,Mathematics;Web Development;Artificial Intelligence
+S020,Ethan Bennett,Cyber Security,Year 1,Cyber Security;Web Development;Business Analytics
+S021,Maya Farouk,Computer Science,Year 2,Artificial Intelligence;Data Science;Software Engineering
+S022,Jonah Nguyen,Computer Science,Year 4,Mathematics;Data Science
+S023,Maya Ibrahim,Computer Science,Year 3,Artificial Intelligence;Web Development;Mathematics
+S024,Hassan Karim,Computer Science,Year 3,Databases;Software Engineering
+S025,Chloe Amin,Computer Science,Year 4,Artificial Intelligence;Data Science
+S026,Youssef Khalil,Computer Science,Year 3,Mathematics;Artificial Intelligence
+S027,Omar Hassan,Software Engineering,Year 3,Web Development;Data Science;Mathematics
+S028,Jonah Ibrahim,Data Science,Year 3,Data Science;Software Engineering
+S029,Youssef Novak,Software Engineering,Year 2,Software Engineering;Mathematics
+S030,Elena Zaki,Data Science,Year 4,Data Science;Web Development
+S031,Youssef Zaki,Data Science,Year 3,Artificial Intelligence;Mathematics;Software Engineering
+S032,Nadia Fouad,Computer Science,Year 3,Artificial Intelligence;Web Development
+S033,Sofia Ibrahim,Cyber Security,Year 1,Cyber Security;Databases
+S034,Noah Almeida,Cyber Security,Year 3,Software Engineering;Cyber Security
+S035,Mariam Nasser,Data Science,Year 4,Data Science;Cyber Security
+S036,Hana Mansour,Data Science,Year 2,Artificial Intelligence;Software Engineering
+S037,Jonah Mansour,Data Science,Year 4,Data Science;Artificial Intelligence;Software Engineering
+S038,Yara Costa,Computer Science,Year 1,Software Engineering;Mathematics;Cyber Security
+S039,Priya Saleh,Cyber Security,Year 2,Cyber Security;Software Engineering
+S040,Nadia Haddad,Information Systems,Year 2,Databases;Data Science
+S041,Leila Almeida,Computer Science,Year 4,Databases;Business Analytics
+S042,Leo Hassan,Cyber Security,Year 3,Cyber Security;Web Development;Mathematics
+S043,Sami Silva,Cyber Security,Year 2,Cyber Security;Databases
+S044,Nora Carter,Software Engineering,Year 2,Software Engineering;Data Science;Web Development
+S045,Adam Rossi,Software Engineering,Year 4,Software Engineering;Mathematics
+S046,Priya Mansour,Cyber Security,Year 4,Cyber Security;Mathematics;Web Development
+S047,Dina Carter,Data Science,Year 1,Data Science;Business Analytics
+S048,Chloe Mansour,Information Systems,Year 2,Web Development;Business Analytics
+S049,Sara Rossi,Information Systems,Year 4,Business Analytics;Data Science;Web Development
+S050,Hana Okeke,Data Science,Year 4,Artificial Intelligence;Business Analytics
+S051,Priya Farouk,Cyber Security,Year 2,Cyber Security;Mathematics
+S052,Omar Carter,Computer Science,Year 2,Mathematics;Cyber Security
+S053,Sara Mansour,Data Science,Year 2,Data Science;Business Analytics;Mathematics
+S054,Leo Zaki,Cyber Security,Year 2,Cyber Security;Software Engineering;Business Analytics
+S055,Yara Moreau,Cyber Security,Year 1,Cyber Security;Business Analytics;Software Engineering
+S056,Farah Mansour,Data Science,Year 4,Data Science;Mathematics;Cyber Security
+S057,Bilal Rahman,Computer Science,Year 2,Artificial Intelligence;Cyber Security
+S058,Ethan Darwish,Data Science,Year 4,Artificial Intelligence;Data Science
+S059,Mina Khalil,Computer Science,Year 2,Software Engineering;Mathematics
+S060,Tariq Sabry,Data Science,Year 4,Data Science;Mathematics;Cyber Security
+S061,Sara Carter,Information Systems,Year 2,Web Development;Software Engineering;Data Science
+S062,Leila Moreau,Data Science,Year 4,Mathematics;Software Engineering;Data Science
+S063,Youssef Aziz,Software Engineering,Year 3,Software Engineering;Mathematics;Artificial Intelligence
+S064,Hassan Haddad,Computer Science,Year 4,Software Engineering;Business Analytics
+S065,Noah Darwish,Cyber Security,Year 3,Cyber Security;Business Analytics;Web Development
+S066,Hana Nasser,Information Systems,Year 3,Business Analytics;Databases;Data Science
+S067,Omar Novak,Information Systems,Year 4,Business Analytics;Software Engineering
+S068,Ziad Saleh,Software Engineering,Year 3,Databases;Mathematics
+S069,Lucas Aziz,Information Systems,Year 4,Business Analytics;Mathematics
+S070,Hugo Nguyen,Cyber Security,Year 1,Software Engineering;Business Analytics
+S071,Malik Farouk,Software Engineering,Year 1,Software Engineering;Web Development
+S072,Layla Keller,Data Science,Year 1,Data Science;Software Engineering;Business Analytics
+S073,Layla Moreau,Software Engineering,Year 2,Software Engineering;Artificial Intelligence
+S074,Ava Karim,Cyber Security,Year 4,Cyber Security;Web Development;Artificial Intelligence
+S075,Sofia Almeida,Information Systems,Year 4,Business Analytics;Cyber Security
+S076,Salma Darwish,Information Systems,Year 1,Business Analytics;Web Development;Cyber Security
+S077,Noah Diallo,Computer Science,Year 3,Artificial Intelligence;Cyber Security
+S078,Yara Nguyen,Information Systems,Year 4,Databases;Software Engineering;Web Development
+S079,Sofia Carter,Software Engineering,Year 2,Web Development;Databases
+S080,Ethan Saleh,Data Science,Year 3,Data Science;Mathematics;Web Development
+S081,Tariq Okeke,Information Systems,Year 4,Business Analytics;Web Development
+S082,Aisha Mansour,Cyber Security,Year 4,Cyber Security;Databases
+S083,Youssef Haddad,Cyber Security,Year 3,Cyber Security;Web Development;Business Analytics
+S084,Hassan Hassan,Computer Science,Year 2,Databases;Business Analytics;Software Engineering
+S085,Mariam Keller,Data Science,Year 3,Data Science;Artificial Intelligence
+S086,Sofia Nasser,Data Science,Year 4,Mathematics;Artificial Intelligence
+S087,Lucas Amin,Data Science,Year 4,Data Science;Software Engineering
+S088,Elena Silva,Computer Science,Year 2,Software Engineering;Databases
+S089,Sara Rahman,Data Science,Year 1,Mathematics;Artificial Intelligence
+S090,Omar Mansour,Computer Science,Year 4,Mathematics;Databases
+S091,Daniel Costa,Data Science,Year 3,Artificial Intelligence;Databases
+S092,Adam Keller,Cyber Security,Year 1,Cyber Security;Software Engineering
+S093,Malik Novak,Information Systems,Year 4,Business Analytics;Software Engineering
+S094,Hugo Diallo,Software Engineering,Year 3,Web Development;Artificial Intelligence
+S095,Lucas Keller,Computer Science,Year 1,Mathematics;Databases;Cyber Security
+S096,Amira Ibrahim,Cyber Security,Year 2,Cyber Security;Data Science
+S097,Nour Petrov,Computer Science,Year 4,Artificial Intelligence;Data Science;Mathematics
+S098,Ethan Keller,Computer Science,Year 3,Artificial Intelligence;Web Development
+S099,Yara Haddad,Software Engineering,Year 1,Web Development;Software Engineering;Business Analytics
+S100,Malik Keller,Data Science,Year 2,Data Science;Web Development;Cyber Security
+S101,Nour Khalil,Computer Science,Year 3,Software Engineering;Cyber Security
+S102,Ziad Nasser,Computer Science,Year 2,Software Engineering;Data Science
+S103,Nadia Rahman,Software Engineering,Year 2,Software Engineering;Business Analytics
+S104,Ziad Zaki,Computer Science,Year 3,Artificial Intelligence;Cyber Security
+S105,Hassan Novak,Data Science,Year 1,Data Science;Cyber Security
+S106,Daniel Almeida,Data Science,Year 3,Data Science;Web Development
+S107,Ibrahim Sabry,Data Science,Year 3,Data Science;Artificial Intelligence;Databases
+S108,Mariam Almeida,Information Systems,Year 2,Business Analytics;Databases
+S109,Amira Rahman,Information Systems,Year 1,Web Development;Software Engineering
+S110,Karim Rahman,Information Systems,Year 3,Databases;Software Engineering
+S111,Tariq Petrov,Computer Science,Year 3,Artificial Intelligence;Databases
+S112,Ibrahim Bennett,Data Science,Year 1,Artificial Intelligence;Software Engineering
+S113,Mariam Hassan,Software Engineering,Year 4,Software Engineering;Databases
+S114,Sara Khalil,Software Engineering,Year 3,Databases;Data Science
+S115,Farah Almeida,Information Systems,Year 4,Business Analytics;Artificial Intelligence;Web Development
+S116,Chloe Nasser,Cyber Security,Year 2,Software Engineering;Web Development
+S117,Priya Haddad,Data Science,Year 3,Data Science;Web Development;Business Analytics
+S118,Mariam Rahman,Information Systems,Year 1,Business Analytics;Artificial Intelligence
+S119,Aisha Zaki,Software Engineering,Year 3,Software Engineering;Business Analytics
+S120,Ziad Mansour,Computer Science,Year 3,Databases;Data Science;Cyber Security
+S121,Sofia Aziz,Software Engineering,Year 1,Software Engineering;Databases;Cyber Security
+S122,Ethan Karim,Computer Science,Year 1,Artificial Intelligence;Mathematics
+S123,Ziad Rahman,Computer Science,Year 1,Mathematics;Software Engineering
+S124,Yara Amin,Software Engineering,Year 2,Software Engineering;Business Analytics;Web Development
+S125,Ibrahim Nguyen,Information Systems,Year 4,Business Analytics;Web Development;Mathematics
+S126,Nora Aziz,Software Engineering,Year 4,Software Engineering;Web Development
+S127,Nora Silva,Software Engineering,Year 1,Software Engineering;Data Science;Cyber Security
+S128,Mariam Haddad,Data Science,Year 2,Data Science;Business Analytics
+S129,Hana Khalil,Software Engineering,Year 3,Databases;Mathematics
+S130,Bilal Aziz,Data Science,Year 3,Mathematics;Artificial Intelligence
+S131,Yara Novak,Software Engineering,Year 3,Software Engineering;Data Science
+S132,Rami Okeke,Computer Science,Year 4,Artificial Intelligence;Web Development;Software Engineering
+S133,Bilal Keller,Software Engineering,Year 1,Databases;Web Development;Business Analytics
+S134,Chloe Bennett,Computer Science,Year 3,Artificial Intelligence;Cyber Security
+S135,Nour Moreau,Data Science,Year 1,Data Science;Artificial Intelligence
+S136,Nadia Carter,Data Science,Year 1,Data Science;Artificial Intelligence
+S137,Mariam Novak,Software Engineering,Year 3,Software Engineering;Data Science
+S138,Nour Ibrahim,Software Engineering,Year 4,Databases;Artificial Intelligence;Cyber Security
+S139,Hassan Saleh,Information Systems,Year 2,Business Analytics;Artificial Intelligence
+S140,Malik Costa,Computer Science,Year 1,Mathematics;Software Engineering
+S141,Nour Fouad,Software Engineering,Year 1,Software Engineering;Artificial Intelligence
+S142,Noah Khalil,Software Engineering,Year 3,Databases;Mathematics
+S143,Dina Darwish,Data Science,Year 3,Data Science;Mathematics
+S144,Farah Fouad,Cyber Security,Year 2,Cyber Security;Data Science
+S145,Hana Farouk,Software Engineering,Year 3,Databases;Business Analytics
+S146,Ava Amin,Cyber Security,Year 2,Cyber Security;Data Science;Software Engineering
+S147,Leo Almeida,Information Systems,Year 1,Databases;Business Analytics
+S148,Elena Petrov,Information Systems,Year 2,Business Analytics;Cyber Security
+S149,Youssef Darwish,Information Systems,Year 1,Business Analytics;Software Engineering
+S150,Leo Keller,Information Systems,Year 2,Business Analytics;Web Development
+S151,Mina Karim,Information Systems,Year 3,Web Development;Business Analytics;Data Science
+S152,Leila Darwish,Data Science,Year 1,Artificial Intelligence;Business Analytics
+S153,Sami Nguyen,Software Engineering,Year 1,Software Engineering;Web Development
+S154,Layla Rossi,Cyber Security,Year 4,Cyber Security;Data Science;Software Engineering
+S155,Youssef Fouad,Information Systems,Year 1,Business Analytics;Cyber Security
+S156,Lucas Nasser,Information Systems,Year 1,Business Analytics;Cyber Security;Databases
+S157,Omar Farouk,Information Systems,Year 1,Databases;Business Analytics;Mathematics
+S158,Mina Petrov,Cyber Security,Year 1,Cyber Security;Business Analytics;Data Science
+S159,Hugo Carter,Computer Science,Year 3,Databases;Web Development
+S160,Jonah Haddad,Software Engineering,Year 3,Web Development;Databases
+S161,Leo Petrov,Data Science,Year 4,Artificial Intelligence;Web Development
+S162,Youssef Rahman,Software Engineering,Year 4,Software Engineering;Data Science
+S163,Chloe Zaki,Computer Science,Year 4,Databases;Data Science
+S164,Aisha Carter,Data Science,Year 3,Data Science;Mathematics;Artificial Intelligence
+S165,Ava Costa,Computer Science,Year 4,Artificial Intelligence;Data Science
+S166,Nadia Hassan,Computer Science,Year 3,Artificial Intelligence;Software Engineering
+S167,Jonah Amin,Software Engineering,Year 3,Web Development;Business Analytics
+S168,Farah Nguyen,Cyber Security,Year 3,Cyber Security;Mathematics
+S169,Maya Zaki,Data Science,Year 3,Data Science;Databases;Web Development
+S170,Elena Okeke,Computer Science,Year 2,Artificial Intelligence;Business Analytics;Databases
+S171,Adam Nasser,Data Science,Year 2,Artificial Intelligence;Business Analytics
+S172,Leila Rahman,Computer Science,Year 2,Mathematics;Data Science;Cyber Security
+S173,Farah Saleh,Software Engineering,Year 2,Databases;Artificial Intelligence
+S174,Youssef Silva,Data Science,Year 2,Artificial Intelligence;Web Development
+S175,Ibrahim Diallo,Cyber Security,Year 4,Cyber Security;Mathematics
+S176,Mariam Mansour,Cyber Security,Year 1,Cyber Security;Artificial Intelligence;Business Analytics
+S177,Malik Bennett,Data Science,Year 2,Data Science;Software Engineering;Cyber Security
+S178,Hugo Hassan,Software Engineering,Year 2,Software Engineering;Web Development
+S179,Ethan Aziz,Cyber Security,Year 2,Cyber Security;Mathematics
+S180,Malik Saleh,Cyber Security,Year 4,Software Engineering;Web Development
+S181,Nour Costa,Cyber Security,Year 4,Cyber Security;Mathematics;Databases
+S182,Nour Silva,Cyber Security,Year 4,Cyber Security;Software Engineering
+S183,Maya Petrov,Data Science,Year 4,Mathematics;Business Analytics
+S184,Priya Moreau,Computer Science,Year 1,Artificial Intelligence;Cyber Security;Data Science
+S185,Noah Zaki,Data Science,Year 1,Artificial Intelligence;Software Engineering;Business Analytics
+S186,Chloe Moreau,Cyber Security,Year 3,Cyber Security;Artificial Intelligence;Mathematics
+S187,Amira Amin,Cyber Security,Year 3,Cyber Security;Web Development
+S188,Jonah Aziz,Software Engineering,Year 4,Software Engineering;Databases
+S189,Amira Carter,Cyber Security,Year 4,Cyber Security;Software Engineering
+S190,Layla Haddad,Computer Science,Year 3,Artificial Intelligence;Business Analytics;Databases
+S191,Dina Ibrahim,Cyber Security,Year 1,Software Engineering;Data Science
+S192,Tariq Karim,Cyber Security,Year 1,Cyber Security;Business Analytics
+S193,Omar Silva,Computer Science,Year 3,Software Engineering;Mathematics
+S194,Chloe Silva,Data Science,Year 2,Data Science;Cyber Security
+S195,Tariq Moreau,Information Systems,Year 3,Databases;Mathematics;Artificial Intelligence
+S196,Ava Bennett,Cyber Security,Year 2,Cyber Security;Web Development
+S197,Chloe Almeida,Cyber Security,Year 3,Cyber Security;Databases;Business Analytics
+S198,Hana Moreau,Data Science,Year 4,Data Science;Software Engineering
+S199,Malik Nasser,Data Science,Year 3,Data Science;Cyber Security
+S200,Ziad Almeida,Cyber Security,Year 4,Cyber Security;Mathematics;Data Science
+S201,Bilal Patel,Cyber Security,Year 3,Cyber Security;Databases;Artificial Intelligence
+S202,Karim Sabry,Cyber Security,Year 4,Cyber Security;Artificial Intelligence;Mathematics
+S203,Daniel Nguyen,Cyber Security,Year 1,Cyber Security;Databases;Web Development
+S204,Dina Moreau,Software Engineering,Year 1,Databases;Artificial Intelligence;Data Science
+S205,Lucas Patel,Information Systems,Year 3,Databases;Software Engineering;Artificial Intelligence
+S206,Adam Hassan,Cyber Security,Year 1,Cyber Security;Data Science
+S207,Adam Diallo,Data Science,Year 2,Data Science;Databases
+S208,Youssef Ibrahim,Data Science,Year 3,Data Science;Business Analytics
+S209,Jonah Okeke,Software Engineering,Year 2,Software Engineering;Artificial Intelligence
+S210,Daniel Sabry,Cyber Security,Year 2,Cyber Security;Databases
+S211,Adam Amin,Software Engineering,Year 2,Software Engineering;Business Analytics
+S212,Jonah Karim,Cyber Security,Year 2,Cyber Security;Data Science;Artificial Intelligence
+S213,Bilal Haddad,Data Science,Year 2,Data Science;Artificial Intelligence
+S214,Amira Aziz,Information Systems,Year 4,Business Analytics;Data Science
+S215,Youssef Sabry,Computer Science,Year 4,Databases;Web Development;Mathematics
+S216,Farah Karim,Software Engineering,Year 3,Databases;Data Science
+S217,Nadia Nguyen,Cyber Security,Year 1,Cyber Security;Mathematics
+S218,Nora Nguyen,Cyber Security,Year 1,Cyber Security;Software Engineering
+S219,Nora Sabry,Computer Science,Year 4,Software Engineering;Cyber Security;Business Analytics
+S220,Sofia Darwish,Software Engineering,Year 4,Software Engineering;Business Analytics
+S221,Leo Nasser,Data Science,Year 1,Mathematics;Artificial Intelligence
+S222,Nadia Darwish,Computer Science,Year 4,Artificial Intelligence;Business Analytics
+S223,Tariq Mansour,Information Systems,Year 4,Databases;Artificial Intelligence
+S224,Rami Costa,Data Science,Year 3,Mathematics;Data Science;Software Engineering
+S225,Salma Rahman,Information Systems,Year 2,Business Analytics;Software Engineering
+S226,Yara Zaki,Information Systems,Year 2,Business Analytics;Web Development
+S227,Adam Khalil,Data Science,Year 4,Data Science;Artificial Intelligence
+S228,Mariam Farouk,Software Engineering,Year 2,Software Engineering;Web Development
+S229,Ibrahim Patel,Cyber Security,Year 4,Software Engineering;Cyber Security
+S230,Ziad Ibrahim,Information Systems,Year 2,Databases;Data Science
+S231,Rami Haddad,Data Science,Year 3,Data Science;Artificial Intelligence;Web Development
+S232,Tariq Aziz,Computer Science,Year 4,Artificial Intelligence;Databases;Cyber Security
+S233,Priya Fouad,Data Science,Year 4,Data Science;Software Engineering;Web Development
+S234,Yara Khalil,Cyber Security,Year 2,Cyber Security;Artificial Intelligence
+S235,Malik Karim,Computer Science,Year 4,Artificial Intelligence;Software Engineering
+S236,Youssef Bennett,Data Science,Year 2,Artificial Intelligence;Cyber Security
+S237,Nour Sabry,Cyber Security,Year 2,Cyber Security;Data Science
+S238,Aisha Keller,Data Science,Year 4,Data Science;Artificial Intelligence;Cyber Security
+S239,Sami Fouad,Information Systems,Year 1,Business Analytics;Databases
+S240,Ethan Khalil,Software Engineering,Year 4,Software Engineering;Business Analytics
+S241,Rami Zaki,Information Systems,Year 1,Web Development;Business Analytics;Cyber Security
+S242,Elena Haddad,Cyber Security,Year 1,Cyber Security;Software Engineering;Artificial Intelligence
+S243,Malik Silva,Computer Science,Year 1,Artificial Intelligence;Mathematics
+S244,Adam Farouk,Data Science,Year 4,Data Science;Cyber Security
+S245,Nora Rahman,Computer Science,Year 1,Artificial Intelligence;Mathematics
+S246,Ava Fouad,Computer Science,Year 4,Software Engineering;Artificial Intelligence
+S247,Salma Patel,Information Systems,Year 1,Databases;Artificial Intelligence
+S248,Layla Saleh,Computer Science,Year 2,Software Engineering;Business Analytics
+S249,Hugo Darwish,Computer Science,Year 1,Mathematics;Business Analytics
+S250,Farah Bennett,Cyber Security,Year 4,Software Engineering;Data Science;Cyber Security
+S251,Karim Ibrahim,Computer Science,Year 3,Artificial Intelligence;Software Engineering
+S252,Chloe Haddad,Computer Science,Year 4,Software Engineering;Data Science;Databases
+S253,Hugo Amin,Data Science,Year 2,Artificial Intelligence;Web Development
+S254,Priya Petrov,Data Science,Year 2,Mathematics;Artificial Intelligence;Software Engineering
+S255,Sara Diallo,Information Systems,Year 1,Business Analytics;Databases
+S256,Nour Rahman,Computer Science,Year 1,Artificial Intelligence;Data Science
+S257,Tariq Saleh,Computer Science,Year 4,Mathematics;Business Analytics
+S258,Ziad Costa,Software Engineering,Year 4,Web Development;Mathematics
+S259,Bilal Amin,Data Science,Year 4,Data Science;Artificial Intelligence
+S260,Bilal Ibrahim,Computer Science,Year 3,Software Engineering;Web Development;Artificial Intelligence
+S261,Sofia Saleh,Computer Science,Year 3,Artificial Intelligence;Mathematics;Databases
+S262,Jonah Costa,Computer Science,Year 4,Artificial Intelligence;Cyber Security;Web Development
+S263,Bilal Petrov,Data Science,Year 1,Data Science;Cyber Security;Software Engineering
+S264,Ibrahim Novak,Computer Science,Year 3,Artificial Intelligence;Web Development;Cyber Security
+S265,Aisha Rahman,Information Systems,Year 3,Web Development;Business Analytics
+S266,Maya Okeke,Cyber Security,Year 2,Cyber Security;Artificial Intelligence
+S267,Omar Nguyen,Software Engineering,Year 2,Databases;Business Analytics
+S268,Karim Patel,Software Engineering,Year 4,Databases;Business Analytics
+S269,Leila Hassan,Computer Science,Year 4,Databases;Cyber Security
+S270,Youssef Costa,Computer Science,Year 1,Software Engineering;Artificial Intelligence
+S271,Ziad Silva,Software Engineering,Year 2,Web Development;Artificial Intelligence
+S272,Jonah Keller,Computer Science,Year 2,Artificial Intelligence;Mathematics;Web Development
+S273,Sara Moreau,Data Science,Year 3,Data Science;Mathematics
+S274,Karim Novak,Information Systems,Year 4,Business Analytics;Cyber Security
+S275,Ibrahim Petrov,Data Science,Year 1,Data Science;Business Analytics
+S276,Mina Costa,Computer Science,Year 1,Software Engineering;Web Development;Business Analytics
+S277,Mina Saleh,Cyber Security,Year 1,Cyber Security;Web Development
+S278,Priya Silva,Computer Science,Year 3,Databases;Artificial Intelligence
+S279,Karim Saleh,Software Engineering,Year 2,Software Engineering;Business Analytics
+S280,Hugo Patel,Computer Science,Year 2,Mathematics;Cyber Security;Software Engineering
+S281,Priya Hassan,Information Systems,Year 2,Business Analytics;Cyber Security
+S282,Bilal Farouk,Computer Science,Year 1,Software Engineering;Web Development
+S283,Hassan Mansour,Computer Science,Year 4,Software Engineering;Cyber Security
+S284,Salma Ibrahim,Computer Science,Year 2,Databases;Data Science
+S285,Hana Silva,Computer Science,Year 1,Artificial Intelligence;Data Science
+S286,Chloe Farouk,Data Science,Year 1,Data Science;Databases;Business Analytics
+S287,Priya Darwish,Data Science,Year 1,Mathematics;Business Analytics
+S288,Hana Bennett,Information Systems,Year 1,Business Analytics;Mathematics
+S289,Hana Fouad,Information Systems,Year 3,Business Analytics;Artificial Intelligence
+S290,Sofia Khalil,Data Science,Year 1,Data Science;Web Development
+S291,Adam Sabry,Computer Science,Year 2,Software Engineering;Data Science;Databases
+S292,Daniel Rossi,Cyber Security,Year 2,Cyber Security;Artificial Intelligence
+S293,Aisha Diallo,Computer Science,Year 1,Databases;Mathematics
+S294,Sara Nasser,Computer Science,Year 3,Artificial Intelligence;Business Analytics
+S295,Ethan Petrov,Cyber Security,Year 3,Cyber Security;Business Analytics
+S296,Yara Patel,Computer Science,Year 4,Artificial Intelligence;Data Science;Business Analytics
+S297,Adam Haddad,Cyber Security,Year 4,Cyber Security;Data Science;Business Analytics
+S298,Daniel Keller,Software Engineering,Year 1,Software Engineering;Web Development
+S299,Hugo Novak,Information Systems,Year 1,Databases;Artificial Intelligence
+S300,Bilal Darwish,Computer Science,Year 2,Artificial Intelligence;Mathematics
+S301,Karim Fouad,Information Systems,Year 2,Business Analytics;Artificial Intelligence
+S302,Sara Ibrahim,Computer Science,Year 3,Mathematics;Artificial Intelligence
+S303,Nadia Costa,Software Engineering,Year 2,Databases;Software Engineering
+S304,Layla Rahman,Software Engineering,Year 3,Databases;Software Engineering
+S305,Aisha Karim,Computer Science,Year 3,Software Engineering;Databases
+S306,Layla Farouk,Cyber Security,Year 2,Cyber Security;Data Science;Mathematics
+S307,Hugo Costa,Software Engineering,Year 3,Software Engineering;Cyber Security;Web Development
+S308,Dina Fouad,Software Engineering,Year 3,Software Engineering;Mathematics;Data Science
+S309,Noah Aziz,Software Engineering,Year 1,Web Development;Mathematics;Software Engineering
+S310,Hassan Zaki,Computer Science,Year 1,Software Engineering;Cyber Security;Mathematics
+S311,Salma Costa,Software Engineering,Year 4,Databases;Artificial Intelligence
+S312,Ibrahim Ibrahim,Data Science,Year 2,Data Science;Mathematics;Web Development
+S313,Jonah Darwish,Cyber Security,Year 3,Cyber Security;Web Development
+S314,Mina Diallo,Information Systems,Year 3,Business Analytics;Software Engineering
+S315,Maya Rahman,Computer Science,Year 1,Artificial Intelligence;Cyber Security;Web Development
+S316,Nour Haddad,Software Engineering,Year 2,Software Engineering;Databases;Mathematics
+S317,Leo Moreau,Computer Science,Year 2,Artificial Intelligence;Business Analytics;Data Science
+S318,Sara Novak,Information Systems,Year 4,Business Analytics;Artificial Intelligence
+S319,Leo Okeke,Data Science,Year 2,Artificial Intelligence;Cyber Security
+S320,Dina Okeke,Software Engineering,Year 2,Software Engineering;Business Analytics
+S321,Leo Khalil,Information Systems,Year 3,Business Analytics;Cyber Security
+S322,Dina Haddad,Computer Science,Year 2,Artificial Intelligence;Databases
+S323,Rami Karim,Data Science,Year 1,Artificial Intelligence;Data Science;Mathematics
+S324,Ibrahim Fouad,Software Engineering,Year 2,Software Engineering;Mathematics;Business Analytics
+S325,Noah Saleh,Software Engineering,Year 4,Software Engineering;Artificial Intelligence
+S326,Ava Nguyen,Data Science,Year 4,Artificial Intelligence;Mathematics
+S327,Ava Nasser,Information Systems,Year 4,Business Analytics;Web Development
+S328,Leila Ibrahim,Computer Science,Year 1,Software Engineering;Artificial Intelligence
+S329,Layla Darwish,Software Engineering,Year 2,Software Engineering;Mathematics
+S330,Noah Hassan,Data Science,Year 3,Data Science;Cyber Security;Software Engineering
+S331,Hugo Okeke,Data Science,Year 2,Data Science;Mathematics;Web Development
+S332,Leila Farouk,Information Systems,Year 4,Databases;Software Engineering
+S333,Nora Fouad,Software Engineering,Year 4,Software Engineering;Artificial Intelligence;Databases
+S334,Youssef Karim,Computer Science,Year 3,Mathematics;Artificial Intelligence
+S335,Aisha Nguyen,Computer Science,Year 3,Mathematics;Artificial Intelligence
+S336,Elena Ibrahim,Software Engineering,Year 3,Software Engineering;Artificial Intelligence;Cyber Security
+S337,Mina Carter,Information Systems,Year 1,Business Analytics;Software Engineering;Web Development
+S338,Bilal Rossi,Cyber Security,Year 4,Cyber Security;Artificial Intelligence
+S339,Sara Saleh,Software Engineering,Year 2,Databases;Cyber Security;Business Analytics
+S340,Lucas Almeida,Cyber Security,Year 4,Cyber Security;Mathematics
+S341,Amira Novak,Software Engineering,Year 1,Databases;Cyber Security
+S342,Dina Nguyen,Cyber Security,Year 4,Cyber Security;Web Development;Artificial Intelligence
+S343,Amira Costa,Cyber Security,Year 4,Cyber Security;Business Analytics;Mathematics
+S344,Jonah Novak,Computer Science,Year 3,Mathematics;Databases
+S345,Sofia Rahman,Software Engineering,Year 4,Software Engineering;Artificial Intelligence
+S346,Ziad Fouad,Cyber Security,Year 2,Cyber Security;Artificial Intelligence
+S347,Lucas Silva,Cyber Security,Year 1,Cyber Security;Business Analytics
+S348,Jonah Silva,Information Systems,Year 4,Databases;Data Science
+S349,Omar Costa,Software Engineering,Year 2,Databases;Software Engineering;Artificial Intelligence
+S350,Karim Petrov,Cyber Security,Year 4,Cyber Security;Data Science
+S351,Sami Ibrahim,Computer Science,Year 2,Artificial Intelligence;Business Analytics
+S352,Rami Farouk,Cyber Security,Year 3,Cyber Security;Databases
+S353,Rami Petrov,Software Engineering,Year 1,Web Development;Mathematics
+S354,Nour Okeke,Computer Science,Year 3,Artificial Intelligence;Software Engineering
+S355,Rami Darwish,Information Systems,Year 4,Databases;Cyber Security
+S356,Sofia Karim,Computer Science,Year 2,Software Engineering;Artificial Intelligence
+S357,Sofia Fouad,Cyber Security,Year 3,Cyber Security;Web Development
+S358,Hassan Silva,Information Systems,Year 3,Databases;Cyber Security
+S359,Aisha Novak,Data Science,Year 1,Data Science;Business Analytics;Artificial Intelligence
+S360,Malik Carter,Data Science,Year 1,Mathematics;Cyber Security;Software Engineering
+S361,Nour Aziz,Computer Science,Year 4,Artificial Intelligence;Data Science
+S362,Mariam Bennett,Software Engineering,Year 1,Databases;Business Analytics;Mathematics
+S363,Sami Sabry,Information Systems,Year 1,Business Analytics;Software Engineering;Mathematics
+S364,Karim Karim,Information Systems,Year 1,Databases;Mathematics
+S365,Bilal Karim,Computer Science,Year 4,Mathematics;Software Engineering;Cyber Security
+S366,Ava Novak,Software Engineering,Year 2,Databases;Web Development;Business Analytics
+S367,Hassan Sabry,Computer Science,Year 2,Databases;Software Engineering
+S368,Ziad Darwish,Cyber Security,Year 3,Cyber Security;Mathematics
+S369,Youssef Nguyen,Computer Science,Year 4,Artificial Intelligence;Databases
+S370,Ethan Mansour,Computer Science,Year 4,Artificial Intelligence;Cyber Security
+S371,Dina Diallo,Computer Science,Year 1,Artificial Intelligence;Web Development
+S372,Youssef Mansour,Cyber Security,Year 3,Software Engineering;Web Development;Mathematics
+S373,Dina Almeida,Information Systems,Year 3,Web Development;Mathematics
+S374,Malik Mansour,Cyber Security,Year 2,Cyber Security;Software Engineering;Business Analytics
+S375,Dina Silva,Information Systems,Year 4,Databases;Data Science
+S376,Layla Mansour,Computer Science,Year 1,Software Engineering;Business Analytics
+S377,Nadia Farouk,Data Science,Year 1,Data Science;Business Analytics
+S378,Omar Patel,Data Science,Year 1,Mathematics;Data Science;Software Engineering
+S379,Dina Rossi,Data Science,Year 4,Data Science;Web Development
+S380,Nour Almeida,Cyber Security,Year 3,Software Engineering;Cyber Security
+S381,Nadia Saleh,Computer Science,Year 1,Artificial Intelligence;Cyber Security
+S382,Malik Fouad,Computer Science,Year 1,Software Engineering;Databases
+S383,Nora Amin,Cyber Security,Year 3,Cyber Security;Databases
+S384,Salma Zaki,Computer Science,Year 3,Artificial Intelligence;Software Engineering
+S385,Omar Moreau,Computer Science,Year 3,Software Engineering;Databases
+S386,Nora Saleh,Software Engineering,Year 3,Web Development;Data Science
+S387,Chloe Khalil,Software Engineering,Year 2,Software Engineering;Databases
+S388,Leo Darwish,Computer Science,Year 2,Mathematics;Cyber Security;Artificial Intelligence
+S389,Layla Novak,Computer Science,Year 1,Artificial Intelligence;Mathematics;Web Development
+S390,Bilal Costa,Data Science,Year 2,Data Science;Business Analytics
+S391,Karim Costa,Cyber Security,Year 3,Cyber Security;Business Analytics;Databases
+S392,Elena Bennett,Computer Science,Year 4,Artificial Intelligence;Mathematics
+S393,Chloe Okeke,Information Systems,Year 4,Business Analytics;Databases
+S394,Leo Nguyen,Software Engineering,Year 2,Software Engineering;Databases;Cyber Security
+S395,Nora Keller,Computer Science,Year 1,Software Engineering;Databases
+S396,Leo Rahman,Information Systems,Year 1,Web Development;Software Engineering
+S397,Amira Nguyen,Computer Science,Year 1,Software Engineering;Web Development;Cyber Security
+S398,Hassan Fouad,Software Engineering,Year 1,Databases;Mathematics
+S399,Omar Saleh,Information Systems,Year 3,Business Analytics;Software Engineering
+S400,Sara Okeke,Data Science,Year 1,Artificial Intelligence;Mathematics;Data Science

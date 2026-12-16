@@ -1,0 +1,9 @@
+stage,seconds,n_itemsets
+collaborative_filtering,1.372333699999217,
+profile_matching,1.4360687999997026,
+hybrid,7.145605400000022,
+association_rules_lookup,0.20285190000049624,
+apriori_itemsets,0.012608799999725306,999.0
+apriori_rules,0.11917910000011034,999.0
+fp_growth_itemsets,0.5977970000003552,999.0
+fp_growth_rules,0.06785880000006728,999.0

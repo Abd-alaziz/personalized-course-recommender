@@ -1,0 +1,21 @@
+# Personalized Course Recommendation System
+# Pin ranges that work on Windows with Python 3.10–3.12.
+
+# Web UI
+streamlit>=1.32.0,<2.0.0
+
+# Data processing
+pandas>=2.1.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+
+# Association rule mining (Apriori and FP-Growth)
+mlxtend>=0.23.0,<0.24.0
+
+# Collaborative filtering (cosine similarity, sparse matrices)
+scikit-learn>=1.4.0,<2.0.0
+
+# Interactive charts
+plotly>=5.18.0,<6.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0

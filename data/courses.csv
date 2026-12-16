@@ -1,0 +1,41 @@
+course_id,course_name,category,difficulty,description,prerequisites,skills
+C01,Introduction to Programming,Programming,Beginner,"First programming course covering variables, control flow, and small programs.",,problem solving;program structure
+C02,Python Programming,Programming,Beginner,Practical Python for students who already know basic programming.,C01,Python;scripting
+C03,Data Structures,Programming,Intermediate,Core data structures and how to choose them for a problem.,C02,lists and trees;algorithmic thinking
+C04,Algorithm Design,Programming,Intermediate,"Design and analysis of common algorithms, including sorting and search.",C03,complexity;algorithm design
+C05,Object-Oriented Programming,Programming,Intermediate,"Classes, objects, and how to structure larger programs.",C02,object-oriented design;modular code
+C06,Discrete Mathematics,Mathematics,Beginner,"Logic, sets, and counting used throughout computing courses.",,logic;sets and relations
+C07,Calculus,Mathematics,Beginner,Single-variable calculus for science and engineering students.,,derivatives;integrals
+C08,Linear Algebra,Mathematics,Intermediate,"Vectors, matrices, and linear systems used in data and graphics.",C07,vectors;matrices
+C09,Probability,Mathematics,Intermediate,Probability models and random variables as a base for statistics.,C07,probability models;random variables
+C10,Statistics,Mathematics,Intermediate,"Estimation, hypothesis tests, and interpreting data.",C09,inference;hypothesis testing
+C11,Data Analysis with Python,Data Science,Intermediate,Cleaning and exploring tabular data with Python.,C02;C10,pandas;exploratory analysis
+C12,Data Visualization,Data Science,Beginner,Choosing and building charts that communicate a result clearly.,C02,charts;visual storytelling
+C13,Database Fundamentals,Databases,Intermediate,Relational modeling and SQL queries against a normalized schema.,C01,SQL;relational modeling
+C14,Advanced Database Systems,Databases,Advanced,"Indexes, query plans, and transactions beyond introductory SQL.",C13,indexing;transactions
+C15,Machine Learning,Artificial Intelligence,Advanced,Supervised learning methods and how to evaluate them honestly.,C02;C08;C10,supervised learning;model evaluation
+C16,Deep Learning,Artificial Intelligence,Advanced,Neural networks for students who have completed machine learning.,C15,neural networks;representation learning
+C17,Natural Language Processing,Artificial Intelligence,Advanced,"Methods for working with text, from features to neural models.",C15,text processing;language models
+C18,Computer Vision,Artificial Intelligence,Advanced,Image representation and models for visual recognition tasks.,C15;C08,image features;visual models
+C19,Data Mining,Data Science,Advanced,"Finding patterns in data, including clustering and frequent itemsets.",C11;C10,clustering;association rules
+C20,Big Data Analytics,Data Science,Advanced,Working with data that no longer fits a single workstation.,C11;C13,distributed data;scalable analytics
+C21,Computer Networks,Cyber Security,Intermediate,"How computers communicate, from links up to application protocols.",C01,TCP/IP;network protocols
+C22,Operating Systems,Software Engineering,Intermediate,"Processes, memory, and the services an operating system provides.",C03,processes;memory management
+C23,Cybersecurity Fundamentals,Cyber Security,Intermediate,"Core security goals, common attacks, and basic defenses.",C21,threats;security principles
+C24,Cryptography,Cyber Security,Advanced,Classical and modern cryptographic tools and what they do not guarantee.,C06;C23,encryption;cryptographic protocols
+C25,Ethical Hacking,Cyber Security,Advanced,Authorized testing methods for finding and reporting weaknesses.,C23;C21,penetration testing;vulnerability analysis
+C26,Network Security,Cyber Security,Advanced,"Protecting networks with filtering, monitoring, and secure design.",C23;C21,firewalls;intrusion detection
+C27,Web Development Fundamentals,Web Development,Beginner,Structure and presentation of web pages for beginning developers.,C01,HTML;CSS
+C28,JavaScript Programming,Web Development,Intermediate,Client-side programming and interaction in the browser.,C27,JavaScript;DOM scripting
+C29,Backend Web Development,Web Development,Intermediate,Building server endpoints that store data and serve a web client.,C02;C13;C28,APIs;server-side programming
+C30,Full Stack Development,Web Development,Advanced,"Combining interface, API, and database into one deployed application.",C29,full-stack applications;deployment
+C31,Software Engineering,Software Engineering,Intermediate,"Requirements, design, testing, and working in a development team.",C05,software process;testing
+C32,Software Project Management,Software Engineering,Intermediate,Planning and tracking a software project with a small team.,C31,agile planning;project estimation
+C33,Cloud Computing,Software Engineering,Advanced,Running applications on cloud infrastructure and managed services.,C21;C22,cloud services;deployment
+C34,Mobile Application Development,Web Development,Intermediate,Building a mobile client with a clear application structure.,C05,mobile interfaces;app structure
+C35,Business Analytics,Business,Intermediate,Using data to answer operational questions in an organization.,C10,KPIs;analytical dashboards
+C36,Digital Marketing Analytics,Business,Beginner,Measuring digital campaigns and reading marketing metrics.,,campaign metrics;audience analysis
+C37,Information Systems,Business,Beginner,How organizations use information systems to run their work.,,business processes;information systems
+C38,AI Ethics and Society,Artificial Intelligence,Beginner,Social and ethical questions raised by data-driven systems.,,responsible AI;social impact
+C39,Computer Architecture,Software Engineering,Intermediate,"How hardware executes programs, from instructions to memory.",C01,instruction sets;hardware organization
+C40,Capstone Project,Software Engineering,Advanced,A team project that integrates earlier coursework into one system.,C31,system integration;technical presentation

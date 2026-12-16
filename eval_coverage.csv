@@ -1,0 +1,5 @@
+algorithm,catalog_coverage,recommendation_coverage,avg_list_length,ineligible_rate
+collaborative_filtering,0.95,0.9606299212598425,6.251968503937008,0.0
+profile_matching,0.95,1.0,11.070866141732283,0.0
+hybrid,0.95,1.0,11.070866141732283,0.0
+association_rules,0.425,0.9973753280839895,4.616797900262467,0.0
