@@ -84,6 +84,7 @@ First load builds the engine bundle once (mines association rules) — expect a 
 | 4 · Data Mining | Apriori vs FP-Growth itemsets/rules, support & lift filters, runtime comparison |
 | 5 · Evaluation | Phase 9 metrics tables + charts loaded from `eval_*.csv` |
 | 6 · Admin | Dataset health checks, config summary, pipeline status |
+| 7 · Add Student | Create a student profile → append to CSVs → immediate hybrid recommendations |
 
 ## Run tests
 

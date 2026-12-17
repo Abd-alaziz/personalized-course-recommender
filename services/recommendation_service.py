@@ -31,6 +31,28 @@ from preprocessing import preprocess
 from utils import helpers
 
 
+def refresh_all_caches() -> None:
+    """Drop every cached function result.
+
+    Call after the dataset changes on disk (e.g. a new student was added)
+    so frames, matrices, mined rules, and per-student recommendations are
+    rebuilt from the updated CSVs. Evaluation CSV caches are untouched —
+    they describe a frozen Phase 9 run.
+    """
+    for fn in (
+        load_frames,
+        student_ids,
+        engine_bundle,
+        course_transactions,
+        hybrid_recommendations,
+        profile_recommendations,
+        cf_recommendations,
+        mine_analysis,
+        profile_preview_recommendations,
+    ):
+        fn.clear()
+
+
 # ---------------------------------------------------------------------------
 # Dataset
 # ---------------------------------------------------------------------------
