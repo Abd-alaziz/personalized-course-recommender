@@ -306,4 +306,4 @@ def test_refresh_all_caches_rebuilds_cleanly():
     )
     # bundle rebuilt: new object with same shapes
     bundle = svc.engine_bundle()
-    assert bundle["grade_matrix"].shape[0] == config.N_STUDENTS
+    assert bundle["grade_matrix"].shape[0] == len(svc.student_ids())

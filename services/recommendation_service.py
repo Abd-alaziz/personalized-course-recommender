@@ -39,6 +39,8 @@ def refresh_all_caches() -> None:
     rebuilt from the updated CSVs. Evaluation CSV caches are untouched —
     they describe a frozen Phase 9 run.
     """
+    from services import learning_path_service
+
     for fn in (
         load_frames,
         student_ids,
@@ -49,6 +51,7 @@ def refresh_all_caches() -> None:
         cf_recommendations,
         mine_analysis,
         profile_preview_recommendations,
+        learning_path_service.generate_learning_path,
     ):
         fn.clear()
 
@@ -277,6 +280,91 @@ def student_summary(student_id: str) -> dict[str, Any]:
             recs.iloc[0]["course_id"] if not recs.empty else None
         ),
     }
+
+
+def academic_progress(
+    student_id: str,
+    enrollments: pd.DataFrame | None = None,
+) -> dict[str, Any]:
+    """Calculable progress metrics for one student.
+
+    Only uses fields that exist in enrollments.csv — no invented degree
+    requirements or credit totals:
+
+    - attempted   : enrollment rows (any status)
+    - finished    : completed == 1 (final grade assigned, incl. F)
+    - passed      : finished with a passing grade (A–D)
+    - failed      : finished with F
+    - in_progress : completed == 0
+    - completion_rate : finished / attempted   ("transcript completion")
+    - pass_rate       : passed / finished      ("grade pass rate")
+    - avg_grade_points: mean CF_GRADE_SCALE over finished grades (None if none)
+    """
+    if enrollments is None:
+        enrollments = load_frames()["enrollments"]
+    sub = enrollments[enrollments["student_id"] == student_id]
+    finished = sub[sub["completed"] == 1]
+    passed_mask = finished["grade"].isin(config.PASSING_GRADES)
+    n_attempted = len(sub)
+    n_finished = len(finished)
+    n_passed = int(passed_mask.sum())
+    grade_points = finished["grade"].map(config.CF_GRADE_SCALE)
+    return {
+        "attempted": n_attempted,
+        "finished": n_finished,
+        "passed": n_passed,
+        "failed": n_finished - n_passed,
+        "in_progress": int((sub["completed"] == 0).sum()),
+        "completion_rate": (n_finished / n_attempted) if n_attempted else 0.0,
+        "pass_rate": (n_passed / n_finished) if n_finished else 0.0,
+        "avg_grade_points": (
+            float(grade_points.mean()) if n_finished else None
+        ),
+    }
+
+
+def student_activity(
+    student_id: str,
+    activity: pd.DataFrame | None = None,
+    courses: pd.DataFrame | None = None,
+    enrollments: pd.DataFrame | None = None,
+) -> pd.DataFrame:
+    """Learning-activity rows for one student, enriched for display.
+
+    learning_activity.csv has no timestamp, so recency comes from the
+    matching enrollment's enrollment_date. Returns columns:
+    enrollment_date, course_id, course_name, category, time_spent,
+    lectures_watched, engagement_score — sorted most recent first.
+    Empty DataFrame (with those columns) when no activity exists.
+    """
+    if activity is None or courses is None or enrollments is None:
+        frames = load_frames()
+        activity = activity if activity is not None else frames["activity"]
+        courses = courses if courses is not None else frames["courses"]
+        enrollments = (
+            enrollments if enrollments is not None else frames["enrollments"]
+        )
+
+    columns = [
+        "enrollment_date", "course_id", "course_name", "category",
+        "time_spent", "lectures_watched", "engagement_score",
+    ]
+    act = activity[activity["student_id"] == student_id]
+    if act.empty:
+        return pd.DataFrame(columns=columns)
+
+    meta = courses[["course_id", "course_name", "category"]]
+    enr = enrollments[["student_id", "course_id", "enrollment_date"]]
+    out = (
+        act.merge(meta, on="course_id", how="left")
+        .merge(enr, on=["student_id", "course_id"], how="left")
+    )
+    out["enrollment_date"] = pd.to_datetime(
+        out["enrollment_date"], errors="coerce"
+    )
+    return out[columns].sort_values(
+        ["enrollment_date", "course_id"], ascending=[False, True]
+    ).reset_index(drop=True)
 
 
 def transcript(student_id: str) -> pd.DataFrame:

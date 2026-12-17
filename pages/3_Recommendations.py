@@ -5,7 +5,7 @@ import streamlit as st
 
 import config
 from services import recommendation_service as svc
-from utils import ui
+from utils import explanation_view, ui
 
 st.set_page_config(page_title="Course Recommendations", layout="wide")
 ui.inject_theme()
@@ -131,6 +131,7 @@ for _, row in view.iterrows():
         b2.metric("Profile (0–100)", f"{row['profile_score']:.1f}", help="Interest/major/level/performance/engagement fit")
         b3.metric("Association (0–1)", f"{row['association_score']:.3f}", help="Best satisfied rule: confidence·lift/(lift+1)·support")
         st.markdown(f"**Description:** {row['description']}")
+    explanation_view.show_explanation(student_id, row["course_id"])
 
 # --- Algorithm comparison tab ---------------------------------------------------
 st.markdown("---")

@@ -295,8 +295,10 @@ def test_mining_inputs_on_generated_dataset(dataset):
     finished = dataset["enrollments"][dataset["enrollments"]["completed"] == 1]
     assert grade_matrix.notna().sum().sum() == len(finished)
 
-    # Engagement covers every enrollment attempt.
-    assert engagement_matrix.notna().sum().sum() == len(dataset["enrollments"])
+    # Every activity record yields one matrix cell. In-progress enrollments
+    # added via page 7 have no activity rows by design, so coverage is
+    # measured against activity, not enrollments.
+    assert engagement_matrix.notna().sum().sum() == len(dataset["activity"])
 
 
 def test_eligibility_on_generated_dataset(dataset):

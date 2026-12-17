@@ -20,6 +20,16 @@ def _split_multi(value: str) -> list[str]:
     return [part for part in value.split(SEPARATOR) if part]
 
 
+def _generated_student_ids(dataset) -> set[str]:
+    """IDs of the originally generated students.
+
+    The Add-Student page appends user-created rows to the CSVs (always at
+    the end), so invariants that only the *generator* guarantees are
+    checked on this subset — the first N_STUDENTS rows.
+    """
+    return set(dataset["students"]["student_id"].iloc[: config.N_STUDENTS])
+
+
 # ---------------------------------------------------------------------------
 # Schemas
 # ---------------------------------------------------------------------------
@@ -42,14 +52,14 @@ def test_activity_schema(dataset):
 
 
 def test_table_sizes_match_config(dataset):
-    assert len(dataset["students"]) == config.N_STUDENTS
+    # User-added students (page 7) legitimately extend students/enrollments
+    # beyond the generation targets; courses are never appended.
+    assert len(dataset["students"]) >= config.N_STUDENTS
     assert len(dataset["courses"]) == config.N_COURSES
-    assert (
-        config.N_ENROLLMENTS_MIN
-        <= len(dataset["enrollments"])
-        <= config.N_ENROLLMENTS_MAX
-    )
-    assert len(dataset["activity"]) == len(dataset["enrollments"])
+    assert len(dataset["enrollments"]) >= config.N_ENROLLMENTS_MIN
+    # In-progress enrollments have no activity rows (page 7 design), so
+    # activity can be a strict subset of enrollments.
+    assert len(dataset["activity"]) <= len(dataset["enrollments"])
 
 
 # ---------------------------------------------------------------------------
@@ -75,10 +85,16 @@ def test_enrollment_foreign_keys_resolve(dataset):
 
 
 def test_activity_rows_align_with_enrollments(dataset):
-    enrollments = dataset["enrollments"][["student_id", "course_id"]]
-    activity = dataset["activity"][["student_id", "course_id"]]
+    # Scoped to generated students: page-7 in-progress enrollments have no
+    # activity rows by design, so 1:1 alignment only holds for generated data.
+    gen_ids = _generated_student_ids(dataset)
+    enrollments = dataset["enrollments"]
+    activity = dataset["activity"]
+    enrollments = enrollments[enrollments["student_id"].isin(gen_ids)]
+    activity = activity[activity["student_id"].isin(gen_ids)]
     pd.testing.assert_frame_equal(
-        enrollments.reset_index(drop=True), activity.reset_index(drop=True)
+        enrollments[["student_id", "course_id"]].reset_index(drop=True),
+        activity[["student_id", "course_id"]].reset_index(drop=True),
     )
 
 
@@ -134,7 +150,11 @@ def test_activity_values_are_plausible(dataset):
 
 def test_prerequisites_passed_before_enrollment(dataset):
     courses = dataset["courses"].set_index("course_id")
+    # Scoped to generated students: user-added students may claim transfer
+    # credit that skips prerequisites (page 7 shows a warning, allows it).
+    gen_ids = _generated_student_ids(dataset)
     enrollments = dataset["enrollments"]
+    enrollments = enrollments[enrollments["student_id"].isin(gen_ids)]
 
     def prerequisites(course_id: str) -> list[str]:
         raw = courses.at[course_id, "prerequisites"]
@@ -175,6 +195,8 @@ def test_difficulty_allowed_for_academic_level(dataset):
     ).merge(
         dataset["courses"][["course_id", "difficulty"]], on="course_id"
     )
+    # Scoped to generated students (see _generated_student_ids).
+    merged = merged[merged["student_id"].isin(_generated_student_ids(dataset))]
     allowed = merged["academic_level"].map(gen.ALLOWED_DIFFICULTY)
     assert all(
         difficulty in levels
@@ -191,7 +213,9 @@ def test_course_load_respects_level_bounds(dataset):
     but possible. We therefore require the upper bound strictly, a
     non-empty transcript, and that nearly all students land in range.
     """
+    gen_ids = _generated_student_ids(dataset)
     counts = dataset["enrollments"].groupby("student_id").size()
+    counts = counts[counts.index.isin(gen_ids)]
     levels = dataset["students"].set_index("student_id")["academic_level"]
 
     below_min = 0
@@ -270,7 +294,13 @@ def test_interest_match_improves_grades(dataset):
 
 
 def test_dataset_reproducible_with_fixed_seed(dataset):
-    """Regenerating with config.RANDOM_SEED must reproduce the CSVs exactly."""
+    """Regenerating with config.RANDOM_SEED reproduces the generated prefix.
+
+    User-added students (page 7) are appended after the generated rows, so
+    the CSVs are compared row-for-row only over the generated prefix.
+    """
     frames = gen.generate_all(seed=config.RANDOM_SEED, write=False)
     for key in ("students", "courses", "enrollments", "activity"):
-        pd.testing.assert_frame_equal(frames[key], dataset[key])
+        expected = frames[key]
+        actual = dataset[key].iloc[: len(expected)]
+        pd.testing.assert_frame_equal(expected, actual.reset_index(drop=True))

@@ -42,13 +42,15 @@ def _assert_recommendations_legal(recs: pd.DataFrame, student_id: str, bundle) -
 
 def test_load_frames_returns_all_four(frames):
     assert set(frames) == {"students", "courses", "enrollments", "activity"}
-    assert len(frames["students"]) == config.N_STUDENTS
+    # >= : user-added students (page 7) may extend the generated dataset.
+    assert len(frames["students"]) >= config.N_STUDENTS
     assert len(frames["courses"]) == config.N_COURSES
 
 
 def test_student_ids_and_labels():
     ids = svc.student_ids()
-    assert len(ids) == config.N_STUDENTS
+    frames = svc.load_frames()
+    assert len(ids) == len(frames["students"])  # includes user-added students
     assert svc.is_valid_student(ids[0])
     assert not svc.is_valid_student("NOPE")
     label = svc.student_label(ids[0])
